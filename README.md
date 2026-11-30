@@ -2,7 +2,7 @@
 
 🚧 **Status: In Development**
 
-This project is actively being developed. New features, improvements, testing, and bug fixes are ongoing.
+This project is being developed. New features, improvements, testing, and bug fixes are ongoing.
 Stage I- A REST API built with C# and ASP.NET Core.
 
 ## Features
